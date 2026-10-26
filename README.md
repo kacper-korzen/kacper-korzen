@@ -65,6 +65,7 @@ Tesseract).
 
 | Project | Description | Stack |
 |---|---|---|
+| [OpusIt projects](https://github.com/kacper-korzen/work-archive-opusit) | Professional software projects archive | Python, C#, SQL, PHP |  
 | [sfo](https://github.com/kacper-korzen/sfo) | CLI tool for automated file organization by type, with dry-run and restore support | Python, Typer, uv |
 | [cv-app](https://github.com/kacper-korzen/cv-app) | Front-end fundamentals project — component-based UI in React | React |
 
